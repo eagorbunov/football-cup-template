@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="20" y1="12" x2="108" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0B1F3A"/>
+    </linearGradient>
+  </defs>
+  <!-- Neutral modern football tournament crest (replace with your club's SVG logo) -->
+  <path d="M64 10L108 24V64C108 92 88 111 64 118C40 111 20 92 20 64V24L64 10Z" fill="url(#shieldGrad)" stroke="#FFFFFF" stroke-width="5"/>
+  <path d="M64 18L100 30V63C100 86 83 102 64 109C45 102 28 86 28 63V30L64 18Z" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Football emblem -->
+  <circle cx="64" cy="58" r="24" fill="#FFFFFF"/>
+  <polygon points="64,45 75,53 71,66 57,66 53,53" fill="#0B1F3A"/>
+  <polygon points="64,34 70,39 68,45 60,45 58,39" fill="#0B1F3A"/>
+  <polygon points="87,51 84,60 77,58 78,51 84,48" fill="#0B1F3A"/>
+  <polygon points="79,78 71,79 70,71 76,68 82,72" fill="#0B1F3A"/>
+  <polygon points="49,78 46,72 52,68 58,71 57,79" fill="#0B1F3A"/>
+  <polygon points="41,51 44,48 50,51 51,58 44,60" fill="#0B1F3A"/>
+  <!-- Three championship stars -->
+  <path d="M44 92L46 96L50 96.5L47 99.5L47.8 103.5L44 101.5L40.2 103.5L41 99.5L38 96.5L42 96L44 92Z" fill="#FBBF24"/>
+  <path d="M64 89L66.5 94L72 94.8L68 98.5L69 104L64 101.2L59 104L60 98.5L56 94.8L61.5 94L64 89Z" fill="#FBBF24"/>
+  <path d="M84 92L86 96L90 96.5L87 99.5L87.8 103.5L84 101.5L80.2 103.5L81 99.5L78 96.5L82 96L84 92Z" fill="#FBBF24"/>
+</svg>

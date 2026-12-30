@@ -1,0 +1,17 @@
+{
+  "name": "Football Cup Live",
+  "short_name": "Cup Live",
+  "description": "Mobile-first youth football tournament scoreboard, standings, and playoff bracket",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/icons/club-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

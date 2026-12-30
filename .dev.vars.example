@@ -1,0 +1,6 @@
+# Local development secrets (copy to .dev.vars — NEVER commit .dev.vars!)
+# 1. Generate COACH_PASSWORD_HASH: npm run hash-password -- "your-password"
+# 2. Generate SESSION_SECRET: openssl rand -hex 32
+ENVIRONMENT=development
+COACH_PASSWORD_HASH=pbkdf2_sha256$100000$REPLACE_WITH_GENERATED_HASH
+SESSION_SECRET=replace-with-a-random-32-byte-hex-secret

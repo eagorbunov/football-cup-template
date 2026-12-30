@@ -1,0 +1,54 @@
+{
+  "id": "winter-blitz-2026",
+  "name": "Hallen-Blitzturnier 2026",
+  "organizer": "SV Beispielstadt",
+  "category": "U9 / F-Jugend · 4 gegen 4",
+  "eventDate": "2026-11-28",
+  "timezone": "Europe/Berlin",
+  "venue": "Sporthalle Nord, Beispielstadt",
+  "language": "de",
+  "theme": {
+    "primaryColor": "#18181B",
+    "accentColor": "#EAB308",
+    "logoPath": "/icons/club-logo.svg",
+    "introAnimation": true
+  },
+  "schedule": {
+    "arrivalTime": "14:00",
+    "firstKickOff": "14:30",
+    "matchDurationMinutes": 8,
+    "changeoverMinutes": 3,
+    "fields": 2,
+    "groupStageBreakMinutes": 8,
+    "prePlacementBreakMinutes": 0,
+    "awardCeremonyMinutes": 15
+  },
+  "rules": {
+    "points": { "win": 3, "draw": 1, "loss": 0 },
+    "tieBreakOrder": ["points", "gd", "gf", "head_to_head", "manual"],
+    "groupTieBreakFinalMethod": "ROCK_PAPER_SCISSORS",
+    "knockoutTieBreakMethods": ["GOLDEN_GOAL", "ROCK_PAPER_SCISSORS"],
+    "knockoutTieBreakBonusGoal": 1
+  },
+  "knockoutFormat": "direct_placement",
+  "groups": [
+    {
+      "code": "A",
+      "name": "Gruppe A",
+      "teams": [
+        { "name": "SV Beispiel 1", "shortName": "Beispiel 1" },
+        { "name": "FC Adler", "shortName": "Adler" },
+        { "name": "TSV Löwen", "shortName": "Löwen" }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Gruppe B",
+      "teams": [
+        { "name": "SV Beispiel 2", "shortName": "Beispiel 2" },
+        { "name": "SC Haie", "shortName": "Haie" },
+        { "name": "SG Falken", "shortName": "Falken" }
+      ]
+    }
+  ]
+}

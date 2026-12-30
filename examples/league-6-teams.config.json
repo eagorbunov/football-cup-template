@@ -1,0 +1,48 @@
+{
+  "id": "spring-league-2026",
+  "name": "Spring Mini-League 2026",
+  "organizer": "Greenfield Youth FC",
+  "category": "U8 · 4v4 League",
+  "eventDate": "2026-05-16",
+  "timezone": "Europe/Berlin",
+  "venue": "Greenfield Park Pitch 1–2",
+  "language": "en",
+  "theme": {
+    "primaryColor": "#14532D",
+    "accentColor": "#16A34A",
+    "logoPath": "/icons/club-logo.svg",
+    "introAnimation": true
+  },
+  "schedule": {
+    "arrivalTime": "09:30",
+    "firstKickOff": "10:00",
+    "matchDurationMinutes": 10,
+    "changeoverMinutes": 3,
+    "fields": 2,
+    "groupStageBreakMinutes": 0,
+    "prePlacementBreakMinutes": 0,
+    "awardCeremonyMinutes": 15
+  },
+  "rules": {
+    "points": { "win": 3, "draw": 1, "loss": 0 },
+    "tieBreakOrder": ["points", "gd", "gf", "head_to_head", "manual"],
+    "groupTieBreakFinalMethod": "ROCK_PAPER_SCISSORS",
+    "knockoutTieBreakMethods": ["GOLDEN_GOAL", "PENALTIES"],
+    "knockoutTieBreakBonusGoal": 0
+  },
+  "knockoutFormat": "league_only",
+  "groups": [
+    {
+      "code": "A",
+      "name": "League Table",
+      "teams": [
+        { "name": "FC Eagles", "shortName": "Eagles" },
+        { "name": "SV Tigers", "shortName": "Tigers" },
+        { "name": "SC Sharks", "shortName": "Sharks" },
+        { "name": "FC Wolves", "shortName": "Wolves" },
+        { "name": "TSV Lions", "shortName": "Lions" },
+        { "name": "SG Hawks", "shortName": "Hawks" }
+      ]
+    }
+  ]
+}

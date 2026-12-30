@@ -1,0 +1,56 @@
+{
+  "id": "royal-cup-2026",
+  "name": "Royal Youth Cup 2026",
+  "organizer": "Blue Star Academy",
+  "category": "U10 · 5v5",
+  "eventDate": "2026-06-20",
+  "timezone": "Europe/Berlin",
+  "venue": "Academy Sports Arena",
+  "language": "en",
+  "theme": {
+    "primaryColor": "#1E3A8A",
+    "accentColor": "#D97706",
+    "logoPath": "/icons/club-logo.svg",
+    "introAnimation": true
+  },
+  "schedule": {
+    "arrivalTime": "13:00",
+    "firstKickOff": "13:30",
+    "matchDurationMinutes": 9,
+    "changeoverMinutes": 3,
+    "fields": 2,
+    "groupStageBreakMinutes": 10,
+    "prePlacementBreakMinutes": 5,
+    "awardCeremonyMinutes": 15
+  },
+  "rules": {
+    "points": { "win": 3, "draw": 1, "loss": 0 },
+    "tieBreakOrder": ["points", "gd", "gf", "head_to_head", "manual"],
+    "groupTieBreakFinalMethod": "DRAW",
+    "knockoutTieBreakMethods": ["GOLDEN_GOAL", "PENALTIES"],
+    "knockoutTieBreakBonusGoal": 1
+  },
+  "knockoutFormat": "top4_semifinals",
+  "groups": [
+    {
+      "code": "A",
+      "name": "Group A",
+      "teams": [
+        { "name": "Blue Stars 1", "shortName": "Stars 1" },
+        { "name": "FC Falcons", "shortName": "Falcons" },
+        { "name": "SV Dynamo", "shortName": "Dynamo" },
+        { "name": "SC Metro", "shortName": "Metro" }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Group B",
+      "teams": [
+        { "name": "Blue Stars 2", "shortName": "Stars 2" },
+        { "name": "FC Rangers", "shortName": "Rangers" },
+        { "name": "TSV Nord", "shortName": "Nord" },
+        { "name": "SG Viktoria", "shortName": "Viktoria" }
+      ]
+    }
+  ]
+}

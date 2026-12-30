@@ -1,0 +1,60 @@
+{
+  "id": "youth-cup-2026",
+  "name": "Youth Football Cup 2026",
+  "organizer": "TSV Lions",
+  "category": "U9 · FUNino 4v4",
+  "eventDate": "2026-12-12",
+  "timezone": "Europe/Berlin",
+  "venue": "Sports Hall Main Street 10, Sample City",
+  "language": "en",
+  "theme": {
+    "primaryColor": "#0B1F3A",
+    "accentColor": "#D6001C",
+    "logoPath": "/icons/club-logo.svg",
+    "introAnimation": true
+  },
+  "schedule": {
+    "arrivalTime": "14:00",
+    "firstKickOff": "14:45",
+    "matchDurationMinutes": 8,
+    "changeoverMinutes": 3,
+    "fields": 2,
+    "groupStageBreakMinutes": 10,
+    "prePlacementBreakMinutes": 5,
+    "awardCeremonyMinutes": 15
+  },
+  "rules": {
+    "points": {
+      "win": 3,
+      "draw": 1,
+      "loss": 0
+    },
+    "tieBreakOrder": ["points", "gd", "gf", "head_to_head", "manual"],
+    "groupTieBreakFinalMethod": "ROCK_PAPER_SCISSORS",
+    "knockoutTieBreakMethods": ["GOLDEN_GOAL", "ROCK_PAPER_SCISSORS"],
+    "knockoutTieBreakBonusGoal": 1
+  },
+  "knockoutFormat": "full_8_team_bracket",
+  "groups": [
+    {
+      "code": "A",
+      "name": "Group A",
+      "teams": [
+        { "name": "FC Eagles", "shortName": "Eagles" },
+        { "name": "SV Tigers", "shortName": "Tigers" },
+        { "name": "United Stars", "shortName": "Stars" },
+        { "name": "VfB Falcons", "shortName": "Falcons" }
+      ]
+    },
+    {
+      "code": "B",
+      "name": "Group B",
+      "teams": [
+        { "name": "SC Sharks", "shortName": "Sharks" },
+        { "name": "FC Wolves", "shortName": "Wolves" },
+        { "name": "TSV Lions", "shortName": "Lions" },
+        { "name": "SG Hawks", "shortName": "Hawks" }
+      ]
+    }
+  ]
+}
